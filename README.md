@@ -11,9 +11,9 @@
 >
 > **Need the full Kimi K3 in production?** 2.8 trillion parameters will not fit
 > a workstation. If you want it running inside your own network instead of
-> behind a closed-source API, RunInfra ships it as a deployable package with a
+> behind a closed-source API, RightNow ships it as a deployable package with a
 > pinned vLLM build, a benchmark receipt and weight verification:
-> **[Kimi K3 on 8x B300 →](https://runinfra.ai/catalog/kimi-k3-b300x8-k3turbo)**
+> **[Kimi K3 on 8x B300 →](https://www.rightnowai.co/dedicated)**
 
 Point any coding agent at a local Kimi model and it works: `k3` translates between the agent's protocol and the model's.
 
@@ -183,16 +183,16 @@ matches.
 uv run python scripts/make_figures.py
 ```
 
-## Built by RunInfra
+## Built by RightNow AI
 
-This project is built and maintained by [RunInfra](https://runinfra.ai/).
+This project is built and maintained by [RightNow AI](https://www.rightnowai.co/).
 
 ### Own the full Kimi K3, on your own infrastructure
 
 This repository is the open half of the work: one model, one GPU, every number
 measured in public.
 
-The other half is [**K3Turbo**](https://runinfra.ai/catalog/kimi-k3-b300x8-k3turbo),
+The other half is [**K3Turbo**](https://www.rightnowai.co/dedicated),
 a commercial package that runs the **full 2.8 trillion parameter Kimi K3** on
 hardware you own. No API, no per-token billing, no prompts leaving your network.
 It is closed source and it ships as a deployable unit rather than a research
@@ -216,7 +216,7 @@ If you want the largest open model in the world running inside your own walls,
 that is what it is for. If you want a 48B model on a single GPU, that is this
 repository, and it is free.
 
-[**See the listing →**](https://runinfra.ai/catalog/kimi-k3-b300x8-k3turbo)
+[**See the listing →**](https://www.rightnowai.co/dedicated)
 
 ## Repository contents
 
