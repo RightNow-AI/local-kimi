@@ -39,10 +39,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/jaberjaber23/local-kimi"
-Repository = "https://github.com/jaberjaber23/local-kimi"
-Issues = "https://github.com/jaberjaber23/local-kimi/issues"
-Changelog = "https://github.com/jaberjaber23/local-kimi/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/RightNow-AI/local-kimi"
+Repository = "https://github.com/RightNow-AI/local-kimi"
+Issues = "https://github.com/RightNow-AI/local-kimi/issues"
+Changelog = "https://github.com/RightNow-AI/local-kimi/blob/main/CHANGELOG.md"
 
 [project.scripts]
 k3 = "k3.cli:main"
